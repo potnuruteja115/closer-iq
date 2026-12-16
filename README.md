@@ -148,7 +148,7 @@ sequenceDiagram
 
     alt Hindsight API error
         API-->>UI: { ok: false, error } (500)
-        UI-->>Rep: Inline rose alert banner; form inputs preserved for retry
+        UI-->>Rep: Inline rose alert banner, form inputs preserved for retry
     end
 ```
 
