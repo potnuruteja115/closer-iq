@@ -38,7 +38,7 @@
 
 # CLOSER.IQ: Autonomous Deal Intelligence
 
-> An enterprise B2B Deal Intelligence Agent built for **Hack With Hyderabad 4.0 — AI Agents That Learn Using Hindsight** (Track: **Sales & Revenue → Deal Intelligence Agent**), powered by **Vectorize Hindsight** persistent memory banks and **Groq** high-speed inference with multi-turn function calling. Never walk into Call #5 having forgotten a past objection, competitor quote, stakeholder preference, or pricing guardrail.
+> An enterprise B2B Deal Intelligence Agent powered by Vectorize Hindsight persistent memory banks and Groq high-speed inference with multi-turn function calling. (Track: **Sales & Revenue → Deal Intelligence Agent**), powered by **Vectorize Hindsight** persistent memory banks and **Groq** high-speed inference with multi-turn function calling. Never walk into Call #5 having forgotten a past objection, competitor quote, stakeholder preference, or pricing guardrail.
 
 ---
 
@@ -324,7 +324,7 @@ Verify a clean production TypeScript build before deploying or presenting:
 npm run build
 ```
 
-### 60-Second Hackathon Demo Walkthrough
+### 60-Second Product Demo Walkthrough
 1. Open **`http://localhost:3000`** to showcase the **Vanta.js 3D WebGL Hero**, **React Bits** (`DecryptedText`, `ShinyText`, `Magnet`, `CountUp`, `SpotlightCard`), **GSAP**, and **Lenis** smooth scroll.
 2. Click **Launch Instant Demo Workspace** (or register a fresh account via `/signup`).
 3. Click **Seed Memory** in the top bar to populate 5 realistic multi-call deal memories into Hindsight Cloud.
