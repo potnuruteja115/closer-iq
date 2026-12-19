@@ -1,4 +1,4 @@
-<h2 align="center">CLOSER.IQ</h2>
+<h1 align="center">CLOSER.IQ: Autonomous Deal Intelligence AI Agent</h1>
 
 ---
 
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Node.js-v18%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
 </p>
 
-<h1 align="center">CLOSER.IQ: Autonomous Deal Intelligence AI Agent</h1>
+<h4 align="center">CLOSER.IQ: Autonomous Deal Intelligence AI Agent</h4>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
