@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="Assests/903f7a58-1030-46c7-a083-d68b19adaf5a.jpg" alt="Hack With Hyderabad 4.0 Banner" width="100%">
-</p>
+<h2 align="center">CLOSER.IQ</h2>
 
 ---
 
